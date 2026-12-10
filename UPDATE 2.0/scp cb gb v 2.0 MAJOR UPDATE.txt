@@ -1,0 +1,11 @@
+scp cb gb v 2.0 MAJOR UPDATE
+
+NEW ADDITIONS
+inventory
+gas mask
+scp-049 victims now kill
+scp-860 & Rooms
+intro sequence
+added some sounds and background music
+
+- BUG FIXES
